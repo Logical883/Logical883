@@ -1,44 +1,28 @@
-# Hi, I'm Albert Yeboah (Logical) 👋
+# Hi, I'm Albert Yeboah (Logical)
 
-🎓 Computer Engineering Graduate at KNUST
+I am a Computer Engineering graduate from KNUST working across software development, machine learning, and product design. I focus on bridging clean engineering with intuitive UI/UX to build scalable, user-centered digital products.
 
-🎨 Graphic Designer | UI/UX Designer | Software Developer | Data Annotator | ML & Data Scientist 
+Right now, I am deepening my work in artificial intelligence, data science and full-stack development with a strong interest in building practical tech solutions that create real impact across Africa.
 
-💻 Passionate about building intuitive digital experiences through design and technology.
+I am always open to collaborating on web applications, design systems, and data-driven software projects.
 
-🚀 Currently exploring Software Development, Artificial Intelligence and Product Design.
-
-🌍 Interested in creating innovative solutions that drive impact across Africa.
-
-🤝 Open to collaborations on web applications, UI/UX projects and technology-driven solutions.
-
-🌐 Portfolio: https://albertportfolio-rho.vercel.app/
+Portfolio: [https://albertportfolio-rho.vercel.app/](https://albertportfolio-rho.vercel.app/)
 
 ---
 
 ### Tech Stack
 
-* React.js
-* Node.js
-* Python
-* Golang
-* MongoDB
-* Postgres
-* GraphQL  
-* JavaScript
-* Git & GitHub
-* Figma
-* Adobe Photoshop
-* Adobe Illustrator
+* **Languages:** Python, Golang, JavaScript
+* **Frontend & Backend:** React.js, Node.js, GraphQL
+* **Databases:** PostgreSQL, MongoDB
+* **Design & Prototyping:** Figma, Adobe Photoshop, Adobe Illustrator
+* **Tools & Workflow:** Git, GitHub, Data Annotation
 
 ---
 
-### Currently Working On
+### Current Focus
 
-* Software Development Projects
-* ML & Data Science Projects
-* UI/UX Design Systems
-* AI & Emerging Technologies
-* Scalable Digital Products
-
-
+* Full-stack software engineering and scalable system architecture
+* Machine learning models and applied data science pipelines
+* End-to-end UI/UX workflows and component design systems
+* Exploring emerging AI tools for real-world problem solving
