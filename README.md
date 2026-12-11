@@ -6,7 +6,7 @@ Right now, I am deepening my work in artificial intelligence, data science and f
 
 I am always open to collaborating on web applications, design systems, and data-driven software projects.
 
-Portfolio: [https://albertportfolio-rho.vercel.app/](https://albertportfolio-rho.vercel.app/)
+Portfolio: ([https://albert-portfolio.yeboahalbert1978.workers.dev/](https://albert-portfolio.yeboahalbert1978.workers.dev/)/)
 
 ---
 
