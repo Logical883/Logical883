@@ -20,34 +20,36 @@
 
 ## Tech Stack
 
-### Languages
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24" height="24" align="center" /> Python &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" width="24" height="24" align="center" /> Golang &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="24" height="24" align="center" /> JavaScript
-
-### Frontend and Backend
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" align="center" /> React.js &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="24" height="24" align="center" /> Node.js &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="24" height="24" align="center" /> GraphQL
-
-### Databases
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="24" height="24" align="center" /> PostgreSQL &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="24" height="24" align="center" /> MongoDB
-
-### Design and Prototyping
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="24" height="24" align="center" /> Figma &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="24" height="24" align="center" /> Adobe Photoshop &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" width="24" height="24" align="center" /> Adobe Illustrator
-
-### Tools and Workflow
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="24" height="24" align="center" /> Git &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="24" height="24" align="center" /> GitHub &nbsp;&nbsp;
-Data Annotation
+<table>
+  <tr>
+    <th align="left" width="220">Category</th>
+    <th align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,go,js&theme=dark" alt="Python, Golang, JavaScript" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend and Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nodejs,graphql&theme=dark" alt="React, Node.js, GraphQL" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB" /></td>
+  </tr>
+  <tr>
+    <td><b>Design and Prototyping</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop, Illustrator" /></td>
+  </tr>
+  <tr>
+    <td><b>Tools and Workflow</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" />
+      <br />
+      <img src="https://img.shields.io/badge/Data_Annotation-2EA44F?style=for-the-badge" alt="Data Annotation" />
+    </td>
+  </tr>
+</table>
 
 ## Current Focus
 
