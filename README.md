@@ -2,7 +2,7 @@
 
 # Hi, I'm Albert Yeboah (Logical)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=4500&pause=1500&color=2EA44F&center=true&vCenter=true&width=700&lines=%3E_+Computer+Engineer;%3E_+Software+Developer;%3E_+Machine+Learning+and+Data+Science;%3E_+UI%2FUX+Designer)](https://git.io/typing-svg)font=JetBrains+Mono&size=22&duration=4500&pause=1500&color=2EA44F&center=true&vCenter=true&width=700&lines=Computer+Engineer;Software+Developer;Machine+Learning+and+Data+Science;UI%2FUX+Designer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=4500&pause=1500&color=2EA44F&center=true&vCenter=true&width=700&lines=%3E_+Computer+Engineer;%3E_+Software+Developer;%3E_+Machine+Learning+and+Data+Science;%3E_+UI%2FUX+Designer)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Logical883&label=Profile%20views&color=0e75b6&style=flat)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2EA44F?style=flat)](https://albert-portfolio.yeboahalbert1978.workers.dev/)
@@ -41,7 +41,7 @@
     <td><b>Design and Prototyping</b></td>
     <td><img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop, Illustrator" /></td>
   </tr>
-    <tr>
+  <tr>
     <td><b>Tools and Workflow</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" />
