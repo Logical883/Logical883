@@ -17,7 +17,7 @@
 - I bridge clean engineering with intuitive UI/UX to build **scalable, user-centered digital products**
 - Currently deepening my work in **artificial intelligence, data science and full-stack development**
 - Interested in practical tech solutions that create real impact across Africa
-- Open to collaborating on **web applications, design systems, and data-driven software projects**
+- Open to collaborating on **web applications, design systems and data-driven software projects**
 
 ## Tech Stack
 
