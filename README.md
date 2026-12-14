@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Albert Yeboah (Logical)
+# Hi, I'm Albert (Logical)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=4500&pause=1500&color=2EA44F&center=true&vCenter=true&width=700&lines=%3E_+Computer+Engineer;%3E_+Software+Developer;%3E_+Machine+Learning+and+Data+Science;%3E_+UI%2FUX+Designer)](https://git.io/typing-svg)
 
