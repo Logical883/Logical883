@@ -56,6 +56,10 @@ Data Annotation
 - End-to-end UI/UX workflows and component design systems
 - Exploring emerging AI tools for real-world problem solving
 
+## 3D Contributions
+
+![3D contribution graph](https://github.com/Logical883/Logical883/raw/main/profile-3d-contrib/profile-night-green.svg)
+
 ## GitHub Stats
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Logical883&show_icons=true&theme=tokyonight)
