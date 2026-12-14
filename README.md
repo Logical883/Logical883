@@ -6,7 +6,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=Logical883&label=Profile%20views&color=0e75b6&style=flat)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2EA44F?style=flat)](https://albert-portfolio.yeboahalbert1978.workers.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](linkedin.com/in/agyapong-albert-yeboah/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://linkedin.com/in/agyapong-albert-yeboah/)
 ![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%20%7C%20UI%2FUX-blue?style=flat)
 
 </div>
