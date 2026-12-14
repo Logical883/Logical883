@@ -41,12 +41,11 @@
     <td><b>Design and Prototyping</b></td>
     <td><img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" alt="Figma, Photoshop, Illustrator" /></td>
   </tr>
-  <tr>
+    <tr>
     <td><b>Tools and Workflow</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" />
-      <br />
-      <img src="https://img.shields.io/badge/Data_Annotation-2EA44F?style=for-the-badge" alt="Data Annotation" />
+      <img src="https://github.com/cvat-ai.png" width="48" height="48" alt="CVAT" />
     </td>
   </tr>
 </table>
