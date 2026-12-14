@@ -1,28 +1,61 @@
+<div align="center">
+
 # Hi, I'm Albert Yeboah (Logical)
 
-I am a Computer Engineering graduate from KNUST working across software development, machine learning, and product design. I focus on bridging clean engineering with intuitive UI/UX to build scalable, user-centered digital products.
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=4500&pause=1500&color=2EA44F&center=true&vCenter=true&width=700&lines=Computer+Engineer;Software+Developer;Machine+Learning+and+Data+Science;UI%2FUX+Designer)](https://git.io/typing-svg)
 
-Right now, I am deepening my work in artificial intelligence, data science and full-stack development with a strong interest in building practical tech solutions that create real impact across Africa.
+![Profile views](https://komarev.com/ghpvc/?username=Logical883&label=Profile%20views&color=0e75b6&style=flat)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2EA44F?style=flat)](https://albert-portfolio.yeboahalbert1978.workers.dev/)
+![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%20%7C%20UI%2FUX-blue?style=flat)
 
-I am always open to collaborating on web applications, design systems, and data-driven software projects.
+</div>
 
-Portfolio: ([https://albert-portfolio.yeboahalbert1978.workers.dev/](https://albert-portfolio.yeboahalbert1978.workers.dev/))
+## About Me
 
----
+- Computer Engineering graduate from KNUST working across **software development, machine learning, and product design**
+- I bridge clean engineering with intuitive UI/UX to build **scalable, user-centered digital products**
+- Currently deepening my work in **artificial intelligence, data science, and full-stack development**
+- Interested in practical tech solutions that create real impact across Africa
+- Open to collaborating on **web applications, design systems, and data-driven software projects**
 
-### Tech Stack
+## Tech Stack
 
-* **Languages:** Python, Golang, JavaScript
-* **Frontend & Backend:** React.js, Node.js, GraphQL
-* **Databases:** PostgreSQL, MongoDB
-* **Design & Prototyping:** Figma, Adobe Photoshop, Adobe Illustrator
-* **Tools & Workflow:** Git, GitHub, Data Annotation
+### Languages
 
----
+![Python](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg) Python &nbsp;
+![Go](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg) Golang &nbsp;
+![JavaScript](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg) JavaScript
 
-### Current Focus
+### Frontend and Backend
 
-* Full-stack software engineering and scalable system architecture
-* Machine learning models and applied data science pipelines
-* End-to-end UI/UX workflows and component design systems
-* Exploring emerging AI tools for real-world problem solving
+![React](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg) React.js &nbsp;
+![Node.js](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg) Node.js &nbsp;
+![GraphQL](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg) GraphQL
+
+### Databases
+
+![PostgreSQL](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg) PostgreSQL &nbsp;
+![MongoDB](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg) MongoDB
+
+### Design and Prototyping
+
+![Figma](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg) Figma &nbsp;
+![Photoshop](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg) Adobe Photoshop &nbsp;
+![Illustrator](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg) Adobe Illustrator
+
+### Tools and Workflow
+
+![Git](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg) Git &nbsp;
+![GitHub](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg) GitHub &nbsp;
+Data Annotation
+
+## Current Focus
+
+- Full-stack software engineering and scalable system architecture
+- Machine learning models and applied data science pipelines
+- End-to-end UI/UX workflows and component design systems
+- Exploring emerging AI tools for real-world problem solving
+
+## GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Logical883&show_icons=true&theme=tokyonight)
